@@ -119,4 +119,4 @@ zones prometteuses, alors que le hasard gaspille des tests.
 Dans la réalité, l'espace chimique contient environ 10⁶⁰ molécules :
 le hasard n'a aucune chance, d'où l'intérêt de l'IA.
 """
-)
+)s
